@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scorch</title>
+<meta name="description" content="Small-batch hot sauce, rated by how much you will regret it. Mix peppers, set the heat, and print a label that warns people.">
+<meta property="og:title" content="Scorch">
+<meta property="og:description" content="Small-batch hot sauce, rated by how much you will regret it. Mix peppers, set the heat, and print a label that warns people.">
+<meta property="og:image" content="https://vadym-rogynskyi.github.io/scorch-hot-sauce/cover.jpg">
+<meta property="og:url" content="https://vadym-rogynskyi.github.io/scorch-hot-sauce/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#E4231B">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section class="t"><div><h1>Scorch</h1><p style="margin-top:14px;font-size:21px">Choose up to four peppers. We will tell you what you have done.</p><div class="pe" id="pe"></div></div><svg id="bo" viewBox="0 0 380 760" role="img" aria-label="Your bottle"></svg><div class="ri"><div id="ht" style="font:400 clamp(36px,4vw,60px)/1 Ultra" aria-live="polite"></div><p id="hd" style="font-size:21px"></p><label>Peppers in the mix, <span id="v1"></span><input type="range" id="pp" min="10" max="80" value="35"></label><label>Mango<input type="range" id="mg" min="0" max="60" value="20"></label><label>Vinegar<input type="range" id="vn" min="10" max="60" value="35"></label><label>Smoke<input type="range" id="sm" min="0" max="10" value="3"></label><label>Name it<input type="text" id="nm" maxlength="16"></label><div class="b"><button id="rn">Name it for me</button><button id="sv">Save the label</button></div></div></section><section class="sc"><h2>Where it sits</h2><div id="sl"></div></section><section class="q"><div><h2>What can you take?</h2><div id="qz" aria-live="polite"></div></div><div><h2>Make it at home</h2><ul id="rc"></ul><p style="margin-top:14px">Wear gloves. Open a window. Do not touch your eyes, or anyone else’s. A home batch is not shelf-stable: keep it in the fridge and use it within two weeks.</p></div></section><footer>Scorch is a fictional hot sauce, made as a design concept. Heat figures are estimates from typical published pepper ranges.</footer>
+<script src="kit.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
